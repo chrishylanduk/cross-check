@@ -35,8 +35,9 @@ dev-frontend:
 dev-backend:
 	uv run uvicorn src.cross_check.main:app --reload --port 8000
 
+# Keep the UI separate from the backend. Phoenix 21 imports LoggingHandler from the SDK.
 dev-phoenix:
-	uv run phoenix serve
+	uvx --python 3.13 --with opentelemetry-sdk==1.45.2 --from arize-phoenix==21.0.0 phoenix serve
 
 dev:
 	@echo "Run these commands in separate terminals:"
