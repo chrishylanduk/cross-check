@@ -27,7 +27,7 @@ dependencies = [
     "sentence-transformers>=3.0.0",
     "numpy>=1.24.0",
     "scikit-learn>=1.0.0",
-    "arize-phoenix>=4.0.0",
+    "arize-phoenix-otel>=0.17.2",
     "opentelemetry-sdk>=1.20.0",
     "opentelemetry-exporter-otlp-proto-http>=1.20.0",
     "openinference-instrumentation-openai>=0.1.45",
@@ -47,7 +47,7 @@ extra-paths = ["src"]
 [tool.deptry.package_module_name_map]
 "python-dotenv" = "dotenv"
 "pyjwt" = "jwt"
-"arize-phoenix" = "phoenix"
+"arize-phoenix-otel" = "phoenix"
 "scikit-learn" = "sklearn"
 
 [tool.deptry.per_rule_ignores]
